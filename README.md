@@ -4,7 +4,7 @@
 
 BeneFile is free, open-source software for organisations that give medical, legal and psychosocial support. Each person you support gets one file. Doctors, lawyers, social workers and psychologists work on the same file, each in their own folder, so the whole team sees the whole picture.
 
-[Website](https://scify.github.io/Benefile/) · [Install](docs/installation.md) · [Documentation](docs/README.md)
+[Website](https://scify.github.io/static-benefile/) · [Install](docs/installation.md) · [Documentation](docs/README.md)
 
 ![The medical folder of a beneficiary in BeneFile, with the history of medical visits.](docs/images/screen-medical.webp)
 
