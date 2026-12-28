@@ -12,7 +12,7 @@
  * This file is loaded by every page, so a change here applies to the whole site.
  */
 window.SCIFY_CONSENT_CONFIG = {
-  gaId: "",
+  gaId: "G-PRVC827FCT",
   privacyUrl: "",
   lang: ""
 };

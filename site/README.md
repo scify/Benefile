@@ -13,7 +13,7 @@ To change the page, edit the files in `site/` and push to `master`. The workflow
 
 The page uses the cookie consent of the SciFY static sites (`_consent/`, the same files as the sites in the `html-pages` repository). Google Analytics loads **only after the visitor accepts** analytics in the cookie banner. Before that, the page sends nothing to Google and sets no analytics cookie.
 
-No ID is set yet (`gaId: ""`), so Google Analytics does not run until you add one.
+The site is set up with the ID `G-PRVC827FCT`.
 
 1. In Google Analytics, open *Admin › Data streams › (the web stream)* and copy the **Measurement ID** (`G-XXXXXXXXXX`).
 2. Put it in `gaId` in [`_consent/config.js`](_consent/config.js), and push. Both pages load this file.
